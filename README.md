@@ -1,3 +1,7 @@
+# Disclaimer
+
+This is fully made with Claude Sonnet 5.5 with just one shot and without any planning.
+
 # chrome-ecore: How to Use
 
 Nov 20, 2026 · @tyo
