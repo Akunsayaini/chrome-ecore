@@ -1,3 +1,6 @@
+# disclaimer
+Fully made by Claude Sonnet 5.5 without any planning with just one shot.
+
 # chrome-ecore
 
 ![build](https://github.com/Akunsayaini/chrome-ecore/actions/workflows/build.yml/badge.svg)
