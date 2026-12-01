@@ -4,7 +4,7 @@ This is fully made with Claude Sonnet 5.5 with just one shot and without any pla
 
 # chrome-ecore: How to Use
 
-Nov 20, 2026 · @tyo
+Nov 20, 2026 · @Claude
 
 chrome-ecore keeps every Chrome process on your E-cores at the lowest priority. Every command below is typed in PowerShell, in the folder that holds `chrome-ecore.exe`.
 
